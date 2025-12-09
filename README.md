@@ -1,4 +1,4 @@
-# -MATLAB-
+# -基于MATLAB的车牌识别系统-
 《基于数字图像处理的MATLAB车牌识别系统》
 <img width="2556" height="1491" alt="image" src="https://github.com/user-attachments/assets/e2dfc39b-9841-4565-83ba-8d697b8a53ed" />
 # 1. 项目背景与目标
